@@ -86,6 +86,7 @@ Provides: /bin/touch
 Provides: /bin/true
 Provides: /bin/uname
 
+BuildRequires: gcc
 BuildRequires: libselinux-devel
 BuildRequires: libacl-devel
 BuildRequires: gettext bison
