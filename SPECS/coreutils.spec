@@ -6,7 +6,7 @@
 Summary: A set of basic GNU tools commonly used in shell scripts
 Name:    coreutils
 Version: 8.22
-Release: %{?xsrel}%{?dist}
+Release: %{?xsrel}~XCPNG2710.4%{?dist}
 License: GPLv3+
 Group:   System Environment/Base
 Url:     http://www.gnu.org/software/coreutils/
